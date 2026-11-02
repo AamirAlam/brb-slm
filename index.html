@@ -62,12 +62,11 @@
         </div>
         <div class="code-card demo" aria-live="polite" aria-label="Simulated BRB demo">
           <div class="demo-tabs" role="tablist"></div>
-          <p class="demo-label">Customer is cancelling…</p>
-          <p class="code-input"><span class="demo-msg"></span><span class="caret"></span></p>
-          <p class="demo-status"><span class="spinner"></span><span class="demo-status-text">Waiting for message</span></p>
-<pre class="demo-json"></pre>
-          <p class="code-result"><span class="check"></span><span class="demo-result"></span></p>
-          <p class="demo-note">Simulated demo · example outputs</p>
+          <ol class="pipe"><li data-step="0">Read</li><li data-step="1">Understand</li><li data-step="2">Check rules</li><li data-step="3">Respond</li></ol>
+          <div class="stage stage-msg"><p class="demo-label">Customer’s cancellation reason</p><p class="code-input"><span class="demo-msg"></span><span class="caret"></span></p></div>
+          <div class="stage stage-intent"><p class="demo-label">What the model hears <span class="conf"></span></p><div class="bars"></div></div>
+          <div class="stage stage-rules"><p class="demo-label">Your business rules</p><ul class="rules"></ul></div>
+          <div class="stage stage-offer"><div class="offer"><span class="offer-icon"></span><div><small class="offer-kicker"></small><strong class="offer-title"></strong></div></div><p class="cancel-note">“Cancel anyway” always stays one click away</p></div>
         </div>
       </section>
 
