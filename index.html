@@ -60,19 +60,14 @@
             <li><strong>Customer chooses.</strong> Accept the alternative or finish cancelling — always one click away.</li>
           </ol>
         </div>
-        <div class="code-card" aria-label="Example BRB output">
-          <p class="code-input">“Honestly I can’t afford this anymore, and I barely use it.”</p>
-<pre>{
-  <b>"primary_intent"</b>: "price",
-  <b>"secondary_intent"</b>: "low_usage",
-  <b>"evidence"</b>: [
-    "I can't afford this anymore",
-    "I barely use it"
-  ],
-  <b>"confidence"</b>: 0.96,
-  <b>"abstain"</b>: false
-}</pre>
-          <p class="code-result"><span class="check">✓</span> Eligible: Starter plan · within margin policy</p>
+        <div class="code-card demo" aria-live="polite" aria-label="Simulated BRB demo">
+          <div class="demo-tabs" role="tablist"></div>
+          <p class="demo-label">Customer is cancelling…</p>
+          <p class="code-input"><span class="demo-msg"></span><span class="caret"></span></p>
+          <p class="demo-status"><span class="spinner"></span><span class="demo-status-text">Waiting for message</span></p>
+<pre class="demo-json"></pre>
+          <p class="code-result"><span class="check"></span><span class="demo-result"></span></p>
+          <p class="demo-note">Simulated demo · example outputs</p>
         </div>
       </section>
 
