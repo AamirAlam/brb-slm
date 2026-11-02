@@ -11,7 +11,7 @@
     <header class="site-header">
       <a class="brand" href="#top" aria-label="BRB home"><span class="brand-mark">✦</span> brb</a>
       <nav class="desktop-nav" aria-label="Main navigation">
-        <a href="#problem">Problem</a><a href="#how-it-works">How it works</a><a href="#why-slm">Why an SLM</a><a href="#proof">Benchmarks</a>
+        <a href="#problem">Problem</a><a href="#how-it-works">How it works</a><a href="#compare">Why BRB</a><a href="#proof">Benchmarks</a>
       </nav>
       <div class="header-actions"><a class="login" href="#how-it-works">See the workflow</a><a class="button button-small" href="#pilot">Join the pilot</a></div>
       <button class="menu-button" aria-label="Open menu" aria-expanded="false">☰</button>
@@ -84,6 +84,30 @@
           <div class="compare-col highlight"><h3>BRB fine-tuned SLM</h3><p>0.6B–1.7B parameters, LoRA-tuned on cancellation language. Fixed JSON, evidence-grounded, fast, and runs privately.</p></div>
           <div class="compare-col"><h3>General-purpose LLM</h3><p>Understands language, but costs more per call and behaves less predictably.</p></div>
         </div>
+      </section>
+
+      <section class="section" id="compare">
+        <p class="eyebrow">The market today</p>
+        <h2>Cancel flows ask <em>what</em>. BRB understands <em>why.</em></h2>
+        <p class="section-lead">Most voluntary churn comes from reasons a business could act on: around 60% of cancellers cite price and 63% say they don’t use the product enough. Today’s tools answer with a dropdown and a coupon.</p>
+        <div class="table-wrap"><table class="compare-table">
+          <thead><tr><th></th><th>Native billing<br /><small>Stripe cancel flow</small></th><th>Cancel-flow SaaS<br /><small>Churnkey, ProsperStack, Raaft</small></th><th>DIY with a big LLM</th><th class="us">BRB</th></tr></thead>
+          <tbody>
+            <tr><td>Reads free-text reasons</td><td>—</td><td>Survey picklist</td><td>✓</td><td class="us">✓</td></tr>
+            <tr><td>Multiple reasons in one message</td><td>—</td><td>—</td><td>Sometimes</td><td class="us">✓ primary + secondary</td></tr>
+            <tr><td>Quotes its evidence</td><td>—</td><td>—</td><td>—</td><td class="us">✓</td></tr>
+            <tr><td>Abstains when unsure</td><td>—</td><td>—</td><td>Rarely</td><td class="us">✓ routes to a human</td></tr>
+            <tr><td>Offer chosen by</td><td>Coupon per reason</td><td>Rules per reason</td><td>The model</td><td class="us">Your rules + margin checks</td></tr>
+            <tr><td>Predictable JSON output</td><td>n/a</td><td>n/a</td><td>Mostly</td><td class="us">≥ 99% target</td></tr>
+            <tr><td>Cost per message</td><td>Included</td><td>Monthly plan</td><td>High</td><td class="us">Small-model cheap</td></tr>
+          </tbody>
+        </table></div>
+        <div class="feature-grid three">
+          <div><h3>Not a discount machine</h3><p>Other tools default to coupons. BRB sends “the integration is broken” to support, not to 20% off, so you don’t pay margin to solve a bug.</p></div>
+          <div><h3>Works with the tools you have</h3><p>BRB produces a structured reason, not a whole new platform. Feed it into Stripe or an existing cancel flow.</p></div>
+          <div><h3>Built for small teams</h3><p>No retention team needed: confident cases get handled automatically and only unclear ones reach a person.</p></div>
+        </div>
+        <p class="fine-print center">Market figures: 2Checkout subscriber survey. Competitor capabilities are based on public product pages as of Nov 2026 and may change.</p>
       </section>
 
       <section class="section" id="guardrails">
